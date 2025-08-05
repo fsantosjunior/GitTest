@@ -1,3 +1,1 @@
 teste
-
-funcao de login implementada
