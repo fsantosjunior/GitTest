@@ -1,3 +1,7 @@
 teste
+<<<<<<< HEAD
 
 funcao de login implementada
+=======
+Ajuste do layout da tela inicial
+>>>>>>> feature/textos2
